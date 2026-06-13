@@ -1,0 +1,6 @@
+{
+  "name": "Free Fire Clock",
+  "description": "A high-performance clock app featuring glowing analog and digital time, accurate date display, world clock tracking, and an immersive Free Fire characters background.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
